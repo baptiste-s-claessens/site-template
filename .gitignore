@@ -1,0 +1,5 @@
+# local ignores - baptiste-s-claessens
+.DS_Store
+*.local
+coverage/
+.pytest_cache/
