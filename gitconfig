@@ -1,0 +1,5 @@
+# configured for site-template (baptiste-s-claessens)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
